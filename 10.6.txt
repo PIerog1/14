@@ -1,0 +1,5 @@
+1.ukrywa pola imie nazwisko wiek  , można kontrolować poprawność danych (setery), obiekt zostaje nie do zmiany 
+2.private- ukrywa element żeby przypoadkowo nie zmienić jego danych
+public- udostepnia element innym klasom
+kod jest bardziej czytelny i łatwiejszy w rozbudowie ,
+3.dodac konstruktor lub zachować setery publiczne żeby klasy pochodne mogly ustawiac dane , utworzy klase dziedzicncza 
